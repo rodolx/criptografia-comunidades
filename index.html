@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criptografía aplicada a las comunidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="inicio">
+    <div class="encabezado">
+        <div class="icono">🔐</div>
+        <div>
+            <h1>Criptografía aplicada a las comunidades</h1>
+            <p>Estudiante: Rodolfo Javier Ipuana Molina</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#presentacion">Presentación</a>
+        <a href="#introduccion">Introducción</a>
+        <a href="#desarrollo">Desarrollo</a>
+        <a href="#casos">Casos prácticos</a>
+        <a href="#conclusiones">Conclusiones</a>
+    </nav>
+</header>
+
+<main>
+    <section id="presentacion" class="seccion">
+        <h2>Presentación</h2>
+        <img src="images/presentacion.svg" alt="Representación de seguridad y comunidad digital">
+        <p class="pie">Representación de una comunidad que utiliza herramientas digitales para comunicarse de forma segura.</p>
+    </section>
+
+    <section id="introduccion" class="seccion">
+        <h2>Introducción</h2>
+        <p>La criptografía es una parte importante de la seguridad informática. Se encarga de utilizar métodos matemáticos para proteger información y evitar que personas no autorizadas puedan acceder a ella. Actualmente está presente en muchas actividades que realizamos por medio de internet, aunque muchas veces no nos damos cuenta de que la estamos utilizando.</p>
+        <p>En las comunidades, la criptografía puede ser útil para proteger conversaciones, archivos, documentos, contraseñas y otros datos personales. Por ejemplo, cuando una persona utiliza una aplicación de mensajería o entra a una página web que utiliza una conexión segura, existen mecanismos criptográficos trabajando para proteger la información.</p>
+        <p>Su importancia está relacionada principalmente con la privacidad y la confianza. Una comunidad que comparte información por medios digitales necesita tener mecanismos que ayuden a evitar la lectura o modificación de datos por parte de personas externas. La criptografía también puede ayudar a verificar la identidad de los usuarios y comprobar que determinada información no haya sido modificada.</p>
+
+        <div class="destacado">
+            <h3>¿Por qué es importante?</h3>
+            <ul>
+                <li>Protege información privada.</li>
+                <li>Ayuda a mantener la integridad de los datos.</li>
+                <li>Permite comprobar identidades.</li>
+                <li>Mejora la confianza en las comunicaciones digitales.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="desarrollo" class="seccion">
+        <h2>Desarrollo / Contenido</h2>
+
+        <h3>Conceptos principales</h3>
+        <div class="tarjetas">
+            <article>
+                <h3>Criptografía simétrica</h3>
+                <p>Utiliza una misma clave para cifrar y descifrar información. Es un método rápido y se puede utilizar para proteger grandes cantidades de datos. Un ejemplo conocido es AES.</p>
+            </article>
+            <article>
+                <h3>Criptografía asimétrica</h3>
+                <p>Utiliza dos claves relacionadas: una pública y una privada. La clave pública puede compartirse, mientras que la privada debe mantenerse protegida.</p>
+            </article>
+            <article>
+                <h3>Funciones hash</h3>
+                <p>Permiten obtener una representación de los datos que puede utilizarse para comprobar su integridad. Son utilizadas en diferentes sistemas de seguridad.</p>
+            </article>
+            <article>
+                <h3>Firmas digitales</h3>
+                <p>Sirven para comprobar la autenticidad y la integridad de información digital. Son útiles cuando se necesita verificar quién produjo o firmó un documento.</p>
+            </article>
+        </div>
+
+        <img src="images/desarrollo.svg" alt="Proceso básico de cifrado">
+        <p class="pie">Ejemplo simplificado del proceso mediante el cual la información puede ser protegida con criptografía.</p>
+
+        <div class="dos-columnas">
+            <div>
+                <h3>Ventajas</h3>
+                <ul>
+                    <li>Protege información personal.</li>
+                    <li>Reduce el riesgo de accesos no autorizados.</li>
+                    <li>Ayuda a detectar modificaciones de datos.</li>
+                    <li>Permite realizar comunicaciones más seguras.</li>
+                    <li>Fortalece la privacidad.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Desventajas y retos</h3>
+                <ul>
+                    <li>Las claves deben guardarse correctamente.</li>
+                    <li>Perder una clave puede causar problemas para recuperar información.</li>
+                    <li>Una mala configuración puede disminuir la seguridad.</li>
+                    <li>No protege por sí sola contra engaños como el phishing.</li>
+                    <li>Los usuarios deben conocer buenas prácticas de seguridad.</li>
+                </ul>
+            </div>
+        </div>
+
+        <h3>Componentes y herramientas</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Elemento</th>
+                    <th>Función</th>
+                    <th>Ejemplo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>AES</td>
+                    <td>Cifrado simétrico</td>
+                    <td>Protección de archivos</td>
+                </tr>
+                <tr>
+                    <td>Clave pública y privada</td>
+                    <td>Autenticación y cifrado</td>
+                    <td>Firmas digitales</td>
+                </tr>
+                <tr>
+                    <td>Hash</td>
+                    <td>Comprobar integridad</td>
+                    <td>Verificar archivos</td>
+                </tr>
+                <tr>
+                    <td>TLS</td>
+                    <td>Proteger comunicaciones</td>
+                    <td>Páginas web seguras</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="casos" class="seccion">
+        <h2>Ejemplos o casos prácticos</h2>
+
+        <div class="casos">
+            <div>
+                <h3>Mensajería</h3>
+                <p>Las aplicaciones de mensajería pueden utilizar cifrado para proteger el contenido de las conversaciones. Esto ayuda a que personas externas no puedan leer fácilmente la información transmitida.</p>
+            </div>
+            <div>
+                <h3>Comunidades educativas</h3>
+                <p>Una institución educativa puede utilizar mecanismos criptográficos para proteger documentos, cuentas de estudiantes y comunicaciones internas.</p>
+            </div>
+            <div>
+                <h3>Organizaciones</h3>
+                <p>Las organizaciones pueden proteger archivos con información de sus integrantes y establecer controles para limitar quién puede acceder a determinados datos.</p>
+            </div>
+        </div>
+
+        <img src="images/casos.svg" alt="Ejemplos de criptografía aplicada en comunidades">
+        <p class="pie">Algunos espacios donde la criptografía puede ser aplicada: educación, comunicación y organizaciones.</p>
+
+        <h3>Comparación</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sin criptografía</th>
+                    <th>Con criptografía</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mayor exposición de la información.</td>
+                    <td>Mayor protección de los datos.</td>
+                </tr>
+                <tr>
+                    <td>Es más difícil verificar el origen de algunos datos.</td>
+                    <td>Se pueden utilizar mecanismos de autenticación.</td>
+                </tr>
+                <tr>
+                    <td>Mayor riesgo ante accesos no autorizados.</td>
+                    <td>Se puede reducir el acceso a personas autorizadas.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="conclusiones" class="seccion">
+        <h2>Conclusiones</h2>
+        <p>La criptografía es una herramienta fundamental para proteger información en las comunidades actuales. Su uso permite mejorar la privacidad, la integridad y la autenticación de los datos que se comparten por medios digitales.</p>
+        <p>También es importante entender que la criptografía no es la única medida necesaria para tener seguridad. Debe estar acompañada de contraseñas seguras, actualizaciones, cuidado con enlaces desconocidos y responsabilidad al compartir información.</p>
+        <p>En la industria actual, la criptografía se utiliza en comunicaciones, páginas web, sistemas de identificación, servicios digitales y muchas otras áreas. Por eso, conocer sus conceptos básicos es importante para cualquier persona que utilice tecnología y especialmente para quienes se están formando en áreas relacionadas con informática.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Derechos reservados</p>
+    <p>Rodolfo Javier Ipuana Molina</p>
+    <p>Criptografía aplicada a las comunidades</p>
+</footer>
+
+<a href="#inicio" class="volver">↑ Volver arriba</a>
+
+</body>
+</html>
