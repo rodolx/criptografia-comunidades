@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="562" viewBox="0 0 1000 562">
+<rect width="1000" height="562" fill="#f5f5f5"/>
+<rect x="70" y="200" width="260" height="160" rx="15" fill="white" stroke="#0077cc" stroke-width="6"/>
+<text x="200" y="275" text-anchor="middle" font-family="Arial" font-size="30" fill="#333">MENSAJE</text>
+<path d="M330 280 H430" stroke="#2ecc71" stroke-width="10"/><polygon points="430,280 405,265 405,295" fill="#2ecc71"/>
+<rect x="430" y="155" width="140" height="250" rx="18" fill="#0077cc"/>
+<text x="500" y="275" text-anchor="middle" font-size="65">🔑</text>
+<text x="500" y="335" text-anchor="middle" font-family="Arial" font-size="20" fill="white">CIFRADO</text>
+<path d="M570 280 H670" stroke="#2ecc71" stroke-width="10"/><polygon points="670,280 645,265 645,295" fill="#2ecc71"/>
+<rect x="670" y="200" width="260" height="160" rx="15" fill="white" stroke="#2ecc71" stroke-width="6"/>
+<text x="800" y="275" text-anchor="middle" font-family="Arial" font-size="30" fill="#333">PROTEGIDO</text>
+<text x="500" y="70" text-anchor="middle" font-family="Arial" font-size="30" fill="#333">PROCESO BÁSICO DE CIFRADO</text>
+</svg>
